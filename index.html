@@ -1,0 +1,518 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Soniya | Academic Homepage</title>
+
+    <meta name="description" content="Academic homepage of Soniya, Assistant Professor of Geography, Government College for Women, Badhra, Haryana.">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* HEADER */
+
+        header {
+            background: linear-gradient(135deg, #102d4d, #24577e);
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .profile-photo {
+            width: 165px;
+            height: 165px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+        }
+
+        header h1 {
+            font-size: 34px;
+            margin-bottom: 8px;
+        }
+
+        header h2 {
+            color: white;
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 17px;
+            margin: 4px;
+        }
+
+        /* NAVIGATION */
+
+        nav {
+            background: #173e60;
+            padding: 16px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 14px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        /* MAIN CONTAINER */
+
+        .container {
+            max-width: 1050px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .container h2 {
+            color: #173e60;
+            font-size: 24px;
+            border-bottom: 2px solid #dce4ec;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .container p {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
+        /* PROFILE SECTION */
+
+        .about-content {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .about-content img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        /* BUTTONS */
+
+        .button {
+            display: inline-block;
+            background: #173e60;
+            color: white;
+            padding: 11px 22px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 12px;
+        }
+
+        .button:hover {
+            background: #28658f;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #102d4d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 700px) {
+
+            header h1 {
+                font-size: 26px;
+            }
+
+            nav {
+                padding: 12px 5px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+                font-size: 13px;
+            }
+
+            .container {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            .about-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <img src="images/pic.png"
+             alt="Soniya Profile Photo"
+             class="profile-photo">
+
+        <h1>SONIYA</h1>
+
+        <h2>Assistant Professor of Geography</h2>
+
+        <p>Government College for Women, Badhra</p>
+
+        <p>Haryana, India</p>
+
+        <a href="#about" class="button"
+           style="background:#ffffff;color:#173e60;">
+           Explore My Profile
+        </a>
+
+    </header>
+
+
+    <!-- NAVIGATION MENU -->
+
+    <nav>
+
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+
+    <!-- ABOUT ME -->
+
+    <section class="container" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-content">
+
+            <img src="images/pic.png"
+                 alt="Soniya Profile">
+
+            <div class="about-text">
+
+                <p>
+                    I am Soniya, an Assistant Professor of Geography
+                    at Government College for Women, Badhra, Haryana.
+                    I have postgraduate qualifications in Geography
+                    and Geoinformatics.
+                </p>
+
+                <p>
+                    My academic and research interests include
+                    Remote Sensing, Geographic Information Systems
+                    (GIS), Climate Change, Drought Assessment,
+                    Groundwater Resources and Machine Learning.
+                </p>
+
+                <p>
+                    I am interested in applying geospatial technologies
+                    and data-driven approaches to understand
+                    environmental and geographical problems.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section class="container" id="education">
+
+        <h2>Academic Qualifications</h2>
+
+        <ul>
+
+            <li>
+                <strong>M.Sc. Geoinformatics</strong><br>
+                Central University of Haryana, Mahendragarh
+                (2022–2024)
+            </li>
+
+            <li>
+                <strong>M.Sc. Geography</strong><br>
+                Central University of Haryana, Mahendragarh
+                (2020–2022)
+            </li>
+
+            <li>
+                <strong>Bachelor of Arts</strong><br>
+                Chaudhary Bansi Lal University, Bhiwani
+                (2017–2020)
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- RESEARCH INTERESTS -->
+
+    <section class="container" id="research">
+
+        <h2>Research Interests</h2>
+
+        <ul>
+
+            <li>Remote Sensing and Geographic Information Systems</li>
+
+            <li>Climate Change and Climate Variability</li>
+
+            <li>Spatio-temporal Drought Assessment</li>
+
+            <li>Groundwater Resources and Potential Zonation</li>
+
+            <li>Machine Learning Applications in Geography</li>
+
+            <li>Environmental and Hydrological Modelling</li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- PUBLICATIONS -->
+
+    <section class="container" id="publications">
+
+        <h2>Publications & Academic Activities</h2>
+
+        <p>
+            My academic activities include research, conference
+            presentations, scientific training and participation
+            in academic programmes.
+        </p>
+
+        <ul>
+
+            <li>
+                Research work on groundwater storage,
+                drought and climate variability.
+            </li>
+
+            <li>
+                Paper presentation at the 13th International
+                Geographical Union Thematic Conference.
+            </li>
+
+            <li>
+                Training in Hydro-Meteorological Data Analysis
+                for Climate Change Studies at NIH, Roorkee.
+            </li>
+
+            <li>
+                Disaster Response and Preparedness training
+                through NIDM.
+            </li>
+
+        </ul>
+
+        <p>
+            Detailed publication information and research papers
+            will be added here.
+        </p>
+
+    </section>
+
+
+    <!-- TEACHING -->
+
+    <section class="container" id="teaching">
+
+        <h2>Teaching Activities</h2>
+
+        <p>
+            My teaching interests include theoretical and
+            practical aspects of Geography and Geoinformatics.
+        </p>
+
+        <ul>
+
+            <li>Physical and Human Geography</li>
+
+            <li>Geographical Techniques</li>
+
+            <li>Remote Sensing and GIS</li>
+
+            <li>Environmental Geography</li>
+
+            <li>Spatial Analysis and Cartography</li>
+
+            <li>Geospatial Applications and Machine Learning</li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- GIS PROJECTS -->
+
+    <section class="container" id="projects">
+
+        <h2>Research & GIS Projects</h2>
+
+        <ul>
+
+            <li>
+                Spatio-temporal assessment of drought using
+                SPI and SPEI.
+            </li>
+
+            <li>
+                Climate variability and teleconnection analysis
+                using Granger Causality.
+            </li>
+
+            <li>
+                Groundwater potential zonation using
+                GIS and Machine Learning.
+            </li>
+
+            <li>
+                Land Surface Temperature analysis using
+                Remote Sensing and GIS.
+            </li>
+
+            <li>
+                Watershed delineation and hydrological analysis.
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section class="container" id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <ul>
+
+            <li>ArcGIS 10.8</li>
+
+            <li>QGIS</li>
+
+            <li>ERDAS Imagine</li>
+
+            <li>Python and Jupyter Notebook</li>
+
+            <li>R Programming</li>
+
+            <li>SPSS Modeler</li>
+
+            <li>Google Earth Engine</li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="container" id="contact">
+
+        <h2>Contact Information</h2>
+
+        <p>
+            <strong>Name:</strong> Soniya
+        </p>
+
+        <p>
+            <strong>Designation:</strong>
+            Assistant Professor of Geography
+        </p>
+
+        <p>
+            <strong>Institution:</strong>
+            Government College for Women, Badhra, Haryana
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            Add your official email address
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Soniya | Academic Homepage</p>
+
+        <p>Geography | Remote Sensing | GIS | Research</p>
+
+    </footer>
+
+</body>
+
+</html>
